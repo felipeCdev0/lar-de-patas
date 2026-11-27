@@ -3,6 +3,12 @@
 Site de adoção de animais feito com HTML, CSS e JavaScript puro (sem frameworks).
 Projeto acadêmico — Fatec Praia Grande.
 
+## Integrantes
+
+- Felipe Calabrez
+- Guilherme Ribeiro Xavier
+- Gabriel Henrique
+  
 ## Telas
 
 - **Início** – destaque dos animais e filtros por porte, idade e sexo
