@@ -37,7 +37,7 @@ lar-de-patas/
 
 ## Como abrir
 
-**Online (GitHub Pages):** no repositório, vá em *Settings → Pages*, escolha a branch `main` e a pasta `/ (root)` e clique em *Save*.
+**Online:** https://felipecdev0.github.io/lar-de-patas/
 
 **No computador:** abra o `index.html` no navegador.
 
